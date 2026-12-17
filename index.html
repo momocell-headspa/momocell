@@ -260,6 +260,23 @@
       color: var(--accent);
     }
 
+    .map-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 9px 16px;
+      background: var(--accent);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      transition: background-color 0.15s ease;
+    }
+
+    .map-btn:hover {
+      background: var(--accent-hover);
+    }
+
     footer {
       margin-top: 26px;
       font-size: 12px;
@@ -269,12 +286,13 @@
 </head>
 <body>
   <div class="container">
-    <!-- 다국어 전환 버튼 (한국어 / 영어 / 일본어 / 대만 중국어) -->
+    <!-- 다국어 전환 버튼 (한국어 / 영어 / 일본어 / 대만 중국어 / 프랑스어) -->
     <div class="lang-switch">
       <button class="lang-btn active" onclick="setLang('ko', this)">KO</button>
       <button class="lang-btn" onclick="setLang('en', this)">EN</button>
       <button class="lang-btn" onclick="setLang('ja', this)">JP</button>
       <button class="lang-btn" onclick="setLang('zh-TW', this)">TW</button>
+      <button class="lang-btn" onclick="setLang('fr', this)">FR</button>
     </div>
 
     <!-- 브랜드 헤더 (로고 이미지) -->
@@ -367,11 +385,14 @@
       <a class="link-btn" href="https://www.instagram.com/momocell.official/" target="_blank" rel="noopener">Instagram (@momocell.official)</a>
     </div>
 
-    <!-- 오시는 길 정보 -->
-    <div class="info-box" id="info-box">
-      <strong>LOCATION</strong><br />
-      부산시 해운대구 우동 1566 푸르지오더원 상가 220호<br />
-      TEL: 010.4885.8189
+    <!-- 오시는 길 정보 + 구글맵 버튼 -->
+    <div class="info-box">
+      <div id="info-text">
+        <strong>LOCATION</strong><br />
+        부산시 해운대구 우동 1566 푸르지오더원 상가 220호<br />
+        TEL: 010.4885.8189
+      </div>
+      <a class="map-btn" href="https://maps.app.goo.gl/RdxRGYX5Uq8StRhU7?g_st=ic" target="_blank" rel="noopener" id="btn-map">구글맵 위치 보기</a>
     </div>
 
     <footer>© 2026 momocell. All rights reserved.</footer>
@@ -403,7 +424,8 @@
         m2d2: "민감성, 비듬, 과다 피지 등 다양한 두피 고민 개선을 위한 맞춤 집중 관리 케어입니다. 두피염증, 열감, 비듬, 각질 등 노폐물을 정화하고, 항염 및 재생력을 강화하여 건강한 두피 밸런스를 회복합니다.",
         m2t3: "탈모집중케어 (80min)", m2p3: "158,000원",
         m2d3: "탈모 고민 완화를 위한 집중 케어 프로그램입니다. 두피 재생을 활성화하고 혈액순환을 촉진하여 유효 성분의 흡수율을 높이고, 모세혈관 형성을 유도해 탈모 진행을 완화하고 건강한 모발 성장 주기를 돕습니다.",
-        info: "<strong>LOCATION</strong><br />부산시 해운대구 우동 1566 푸르지오더원 상가 220호<br />TEL: 010.4885.8189"
+        info: "<strong>LOCATION</strong><br />부산시 해운대구 우동 1566 푸르지오더원 상가 220호<br />TEL: 010.4885.8189",
+        map: "구글맵 위치 보기"
       },
       en: {
         desc: "Welcome to Busan 🌊✈️\nPrivate Head Spa & Scalp Care in Haeundae",
@@ -429,7 +451,8 @@
         m2d2: "Customized care for sensitive scalps, dandruff, excess oil, and irritation. Helps soothe the scalp and restore a healthy scalp balance.",
         m2t3: "✨ Hair Loss Intensive Care (80 min)", m2p3: "158,000 KRW",
         m2d3: "A targeted treatment designed to help reduce hair loss. It supports scalp health, promotes circulation, and helps enhance the absorption of active ingredients to support a healthy hair growth cycle.",
-        info: "<strong>LOCATION</strong><br />#220, Prugio The One Officetel, 1566 U-dong, Haeundae-gu, Busan, South Korea<br />TEL: +82-10-4885-8189"
+        info: "<strong>LOCATION</strong><br />#220, Prugio The One Officetel, 1566 U-dong, Haeundae-gu, Busan, South Korea<br />TEL: +82-10-4885-8189",
+        map: "Open in Google Maps"
       },
       ja: {
         desc: "釜山・海雲台 プライベートヘッドスパ＆頭皮ケア\n1:1 オーダーメイド管理 · 完全予約制",
@@ -455,7 +478,8 @@
         m2d2: "敏感肌、フケ、過剰な皮脂など様々な頭皮悩みに対応するオーダーメイド集中ケア。炎症・熱感・角質などの老廃物を浄化し、健やかなバランスを回復します。",
         m2t3: "脱毛集中ケア (80min)", m2p3: "158,000ウォン",
         m2d3: "抜け毛・薄毛のお悩みを緩和する集中プログラム。頭皮再生を活性化し血行を促進して有効成分の吸収率を高め、毛根強化と健やかなヘアサイクルをサポートします。",
-        info: "<strong>LOCATION</strong><br />釜山市海雲台区佑洞1566 プルジオ・ザ・ワン 220号<br />(#220, Prugio The One, 1566 U-dong, Haeundae-gu, Busan)<br />TEL: +82-10-4885-8189"
+        info: "<strong>LOCATION</strong><br />釜山市海雲台区佑洞1566 プルジオ・ザ・ワン 220号<br />(#220, Prugio The One, 1566 U-dong, Haeundae-gu, Busan)<br />TEL: +82-10-4885-8189",
+        map: "Googleマップで見る"
       },
       "zh-TW": {
         desc: "釜山海雲台 私人頂級頭療 & 頭皮護理\n1:1 客製化管理 · 採預約制",
@@ -481,7 +505,35 @@
         m2d2: "針對敏感、頭皮屑、出油過多等多種頭皮困擾的客製化集中護理。淨化發炎、燥熱、角質等老廢物質，強化修護與再生力，恢復健康頭皮平衡。",
         m2t3: "防掉髮集中護理 (80min)", m2p3: "158,000韓元",
         m2d3: "專為緩解掉髮困擾設計的密集護理療程。活化頭皮再生與血液循環，提高有效成分吸收率，協助緩解掉髮並維持健康毛髮生長週期。",
-        info: "<strong>LOCATION</strong><br />釜山廣域市海雲台區佑洞1566 Prugio The One 商場 220號<br />(#220, Prugio The One, 1566 U-dong, Haeundae-gu, Busan)<br />TEL: +82-10-4885-8189"
+        info: "<strong>LOCATION</strong><br />釜山廣域市海雲台區佑洞1566 Prugio The One 商場 220號<br />(#220, Prugio The One, 1566 U-dong, Haeundae-gu, Busan)<br />TEL: +82-10-4885-8189",
+        map: "開啟 Google 地圖"
+      },
+      fr: {
+        desc: "Bienvenue à Busan 🌊✈️\nHead Spa Privé & Soins du Cuir Chevelu à Haeundae",
+        promoTitle: "🤎 Offre 1re visite + Avis Google",
+        promoDesc: "Laissez un avis Google et bénéficiez de 5 000 KRW de réduction sur votre première visite !",
+        labelBooking: "RÉSERVATION & CONTACT",
+        naver: "Réserver via Naver",
+        whatsapp: "Réserver / Contact sur WhatsApp",
+        line: "Réserver / Contact sur LINE",
+        tel: "Appeler (+82-10-4885-8189)",
+        labelMenu: "CARTE DES SOINS MOMOCELL",
+        cat1: "Head Spa & Détox du Cuir Chevelu",
+        m1t1: "✨ Basic Head Spa (60 min)", m1p1: "98 000 KRW",
+        m1d1: "Comprend un diagnostic professionnel du cuir chevelu ainsi que les étapes essentielles : relaxation aromatique, masque capillaire, massage du cuir chevelu et de la nuque, et soin des cheveux pour favoriser l'équilibre et la détente.",
+        m1t2: "✨💧 Relaxing CO₂ Water Spa (70 min)", m1p2: "118 000 KRW",
+        m1d2: "Une expérience Head Spa relaxante haut de gamme incluant une thérapie à l'eau gazeuse (CO₂).\nComprend un diagnostic professionnel, une relaxation aromatique, un masque du cuir chevelu, un massage relaxant du crâne et de la nuque, un soin rafraîchissant à l'eau CO₂ et un soin capillaire.",
+        m1t3: "✨ Soin Détox + Relaxing CO₂ Water Spa (80 min)", m1p3: "158 000 KRW",
+        m1d3: "Un soin détox spécialisé pour les cuirs chevelus fragilisés par les colorations fréquentes et les agressions extérieures.\nÀ l'aide d'actifs marins riches en minéraux, il purifie les impuretés et rétablit l'équilibre.\nEnrichi d'un spa à l'eau CO₂, d'un massage profond du cuir chevelu, de la nuque et du décolleté, et d'un enveloppement détox abdominal chaud (pour les clientes).",
+        cat2: "Anti-Chute & Soins Correctifs",
+        m2t1: "✨ Soin Fortifiant des Racines (70 min)", m2p1: "138 000 KRW",
+        m2d1: "Conçu pour les racines fragilisées et les cheveux fins. Nourrit le cuir chevelu, aide à améliorer la circulation et fortifie les racines pour des cheveux plus sains et plus denses.",
+        m2t2: "✨ Soin Correctif du Cuir Chevelu (70 min)", m2p2: "138 000 KRW",
+        m2d2: "Soin sur mesure pour les cuirs chevelus sensibles, pellicules, excès de sébum et irritations. Aide à apaiser le cuir chevelu et à restaurer un équilibre sain.",
+        m2t3: "✨ Soin Intensif Anti-Chute (80 min)", m2p3: "158 000 KRW",
+        m2d3: "Un traitement ciblé pour aider à réduire la chute des cheveux. Il soutient la santé du cuir chevelu, stimule la circulation et optimise l'absorption des actifs pour favoriser un cycle de croissance sain.",
+        info: "<strong>ADRESSE</strong><br />#220, Prugio The One Officetel, 1566 U-dong, Haeundae-gu, Busan, South Korea<br />TEL: +82-10-4885-8189",
+        map: "Ouvrir dans Google Maps"
       }
     };
 
@@ -507,7 +559,8 @@
       document.getElementById("m2-t2").innerText = t.m2t2; document.getElementById("m2-p2").innerText = t.m2p2; document.getElementById("m2-d2").innerText = t.m2d2;
       document.getElementById("m2-t3").innerText = t.m2t3; document.getElementById("m2-p3").innerText = t.m2p3; document.getElementById("m2-d3").innerText = t.m2d3;
 
-      document.getElementById("info-box").innerHTML = t.info;
+      document.getElementById("info-text").innerHTML = t.info;
+      document.getElementById("btn-map").innerText = t.map;
 
       document.querySelectorAll(".lang-btn").forEach(btn => btn.classList.remove("active"));
       el.classList.add("active");
