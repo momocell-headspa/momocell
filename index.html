@@ -1,5 +1,6 @@
+
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -286,10 +287,10 @@
 </head>
 <body>
   <div class="container">
-    <!-- 다국어 전환 버튼 (한국어 / 영어 / 일본어 / 대만 중국어 / 프랑스어) -->
+    <!-- 다국어 전환 버튼 (영어 기본 우선) -->
     <div class="lang-switch">
-      <button class="lang-btn active" onclick="setLang('ko', this)">KO</button>
-      <button class="lang-btn" onclick="setLang('en', this)">EN</button>
+      <button class="lang-btn active" onclick="setLang('en', this)">EN</button>
+      <button class="lang-btn" onclick="setLang('ko', this)">KO</button>
       <button class="lang-btn" onclick="setLang('ja', this)">JP</button>
       <button class="lang-btn" onclick="setLang('zh-TW', this)">TW</button>
       <button class="lang-btn" onclick="setLang('fr', this)">FR</button>
@@ -299,83 +300,86 @@
     <div class="profile-card">
       <img src="logo.jpg" alt="momocell" class="brand-logo" />
       <div class="brand-tag">Anti Hair Loss . Scalp . Detox</div>
-      <p class="brand-desc" id="brand-desc">부산 해운대 프라이빗 헤드스파 & 두피케어
-1:1 맞춤 관리 · 예약제 운영</p>
+      <p class="brand-desc" id="brand-desc">Welcome to Busan 🌊✈️
+Private Head Spa & Scalp Care in Haeundae</p>
     </div>
 
     <!-- 첫 방문 + 구글 리뷰 할인 배너 -->
     <div class="promo-banner">
-      <div class="promo-title" id="promo-title">🤎 첫 방문 + 구글 리뷰 이벤트</div>
-      <div class="promo-desc" id="promo-desc">구글 리뷰 작성 시 첫 방문 5,000원 할인!</div>
+      <div class="promo-title" id="promo-title">🤎 First Visit + Google Review Special</div>
+      <div class="promo-desc" id="promo-desc">Leave a Google review and receive 5,000 KRW OFF on your first visit!</div>
     </div>
 
     <div class="links">
       <!-- 예약 / 문의 -->
       <div class="section-label" id="label-booking">BOOKING & INQUIRY</div>
-      <a class="link-btn primary" href="https://m.booking.naver.com/booking/13/bizes/1451862?theme=place&entry=pll&lang=ko" target="_blank" rel="noopener" id="btn-naver">네이버 예약하기</a>
-      <a class="link-btn" href="https://wa.me/message/YHQMMIMLMKG2M1" target="_blank" rel="noopener" id="btn-whatsapp">WhatsApp 예약 / 문의</a>
-      <a class="link-btn" href="https://lin.ee/xxVhUr7n" target="_blank" rel="noopener" id="btn-line">LINE 예약 / 문의</a>
-      <a class="link-btn" href="tel:01048858189" id="btn-tel">전화 문의 (010-4885-8189)</a>
+      <a class="link-btn primary" href="https://m.booking.naver.com/booking/13/bizes/1451862?theme=place&entry=pll&lang=ko" target="_blank" rel="noopener" id="btn-naver">Book via Naver</a>
+      <a class="link-btn" href="https://wa.me/message/YHQMMIMLMKG2M1" target="_blank" rel="noopener" id="btn-whatsapp">Book / Inquiry on WhatsApp</a>
+      <a class="link-btn" href="https://lin.ee/xxVhUr7n" target="_blank" rel="noopener" id="btn-line">Book / Inquiry on LINE</a>
+      <a class="link-btn" href="tel:01048858189" id="btn-tel">Call (+82-10-4885-8189)</a>
 
       <!-- 메뉴 카테고리 (아코디언) -->
-      <div class="section-label" id="label-menu">PROGRAM MENU</div>
+      <div class="section-label" id="label-menu">MOMOCELL HEAD SPA MENU</div>
 
       <div class="menu-box">
         <button class="menu-toggle" onclick="toggleMenu(this)">
-          <span id="menu-cat1-title">헤드스파 & 두피 디톡스</span>
+          <span id="menu-cat1-title">Head Spa & Scalp Detox</span>
           <span class="arrow">▼</span>
         </button>
         <div class="menu-content">
           <div class="menu-item">
             <div class="menu-item-header">
-              <div class="menu-item-title" id="m1-t1">베이직헤드스파 (60min)</div>
-              <div class="menu-item-price" id="m1-p1">98,000원</div>
+              <div class="menu-item-title" id="m1-t1">✨ Basic Head Spa (60 min)</div>
+              <div class="menu-item-price" id="m1-p1">98,000 KRW</div>
             </div>
-            <div class="menu-item-desc" id="m1-d1">두피 및 탈모 진단을 포함한 정밀 분석 후 진행되는 기본 케어입니다. 아로마 릴렉싱, 두피팩, 두피·목 마사지, 트리트먼트를 통해 두피와 모발 컨디션을 개선하며, 기본적인 두피 밸런스 회복과 힐링에 도움을 줍니다.</div>
+            <div class="menu-item-desc" id="m1-d1">Includes professional scalp analysis and essential care steps such as aroma relaxation, a scalp pack, scalp and neck massage, and hair treatment to promote scalp balance and relaxation.</div>
           </div>
           <div class="menu-item">
             <div class="menu-item-header">
-              <div class="menu-item-title" id="m1-t2">릴렉싱 탄산 워터스파 (70min)</div>
-              <div class="menu-item-price" id="m1-p2">118,000원</div>
+              <div class="menu-item-title" id="m1-t2">✨💧 Relaxing CO₂ Water Spa (70 min)</div>
+              <div class="menu-item-price" id="m1-p2">118,000 KRW</div>
             </div>
-            <div class="menu-item-desc" id="m1-d2">탄산 워터 테라피를 접목한 프리미엄 릴렉싱 헤드스파 프로그램입니다. 전문 두피 진단을 시작으로 아로마 릴렉싱 두피 및 목 마사지, 두피팩, 탄산 워터 테라피, 헤어 트리트먼트까지 진행하여 두피와 모발을 산뜻하게 관리하고 편안한 휴식을 선사합니다.</div>
+            <div class="menu-item-desc" id="m1-d2">A premium relaxing head spa experience featuring CO₂-infused water therapy.
+Includes professional scalp analysis, aroma relaxation, a scalp pack, relaxing scalp and neck massage, a refreshing CO₂ water treatment, and hair treatment for an enhanced scalp care and relaxation experience.</div>
           </div>
           <div class="menu-item">
             <div class="menu-item-header">
-              <div class="menu-item-title" id="m1-t3">두피디톡스 + 릴렉싱 탄산 워터스파 (80min)</div>
-              <div class="menu-item-price" id="m1-p3">158,000원</div>
+              <div class="menu-item-title" id="m1-t3">✨ Scalp Detox Care + Relaxing CO₂ Water Spa (80 min)</div>
+              <div class="menu-item-price" id="m1-p3">158,000 KRW</div>
             </div>
-            <div class="menu-item-desc" id="m1-d3">잦은 염색과 외부 환경으로 지친 두피를 위한 집중 디톡스 케어입니다. 해양 활성 성분을 통해 노폐물 배출을 돕고, 탄산 워터 스파와 깊이 있는 두피·목·데콜테 마사지, 따뜻한 복부 디톡스 팩(여성 고객 대상)이 함께 진행되어 전신 릴렉싱과 디톡스 효과를 높여줍니다.</div>
+            <div class="menu-item-desc" id="m1-d3">A specialized detox treatment designed for scalps stressed by frequent hair coloring and external aggressors.
+Using mineral-rich marine active ingredients, this treatment helps cleanse scalp impurities and restore a healthy scalp balance.
+Enhanced with a Relaxing CO₂ Water Spa, deep scalp/neck/décolleté massage, and a warm abdominal detox pack (for female clients).</div>
           </div>
         </div>
       </div>
 
       <div class="menu-box">
         <button class="menu-toggle" onclick="toggleMenu(this)">
-          <span id="menu-cat2-title">탈모 & 모근·문제성 집중케어</span>
+          <span id="menu-cat2-title">Anti Hair Loss & Corrective Care</span>
           <span class="arrow">▼</span>
         </button>
         <div class="menu-content">
           <div class="menu-item">
             <div class="menu-item-header">
-              <div class="menu-item-title" id="m2-t1">모근강화케어 (70min)</div>
-              <div class="menu-item-price" id="m2-p1">138,000원</div>
+              <div class="menu-item-title" id="m2-t1">✨ Hair Root Strengthening Care (70 min)</div>
+              <div class="menu-item-price" id="m2-p1">138,000 KRW</div>
             </div>
-            <div class="menu-item-desc" id="m2-d1">약해진 모근과 힘없는 모발을 위한 두피 강화 케어입니다. 두피 영양공급과 순환 개선을 통해 모근을 강화하고 건강한 모발 성장을 도와줍니다.</div>
+            <div class="menu-item-desc" id="m2-d1">Designed for weak roots and thinning hair. Nourishes the scalp, helps improve circulation, and strengthens the hair roots to support healthier, fuller-looking hair.</div>
           </div>
           <div class="menu-item">
             <div class="menu-item-header">
-              <div class="menu-item-title" id="m2-t2">문제성두피재생케어 (70min)</div>
-              <div class="menu-item-price" id="m2-p2">138,000원</div>
+              <div class="menu-item-title" id="m2-t2">✨ Corrective Scalp Care (70 min)</div>
+              <div class="menu-item-price" id="m2-p2">138,000 KRW</div>
             </div>
-            <div class="menu-item-desc" id="m2-d2">민감성, 비듬, 과다 피지 등 다양한 두피 고민 개선을 위한 맞춤 집중 관리 케어입니다. 두피염증, 열감, 비듬, 각질 등 노폐물을 정화하고, 항염 및 재생력을 강화하여 건강한 두피 밸런스를 회복합니다.</div>
+            <div class="menu-item-desc" id="m2-d2">Customized care for sensitive scalps, dandruff, excess oil, and irritation. Helps soothe the scalp and restore a healthy scalp balance.</div>
           </div>
           <div class="menu-item">
             <div class="menu-item-header">
-              <div class="menu-item-title" id="m2-t3">탈모집중케어 (80min)</div>
-              <div class="menu-item-price" id="m2-p3">158,000원</div>
+              <div class="menu-item-title" id="m2-t3">✨ Hair Loss Intensive Care (80 min)</div>
+              <div class="menu-item-price" id="m2-p3">158,000 KRW</div>
             </div>
-            <div class="menu-item-desc" id="m2-d3">탈모 고민 완화를 위한 집중 케어 프로그램입니다. 두피 재생을 활성화하고 혈액순환을 촉진하여 유효 성분의 흡수율을 높이고, 모세혈관 형성을 유도해 탈모 진행을 완화하고 건강한 모발 성장 주기를 돕습니다.</div>
+            <div class="menu-item-desc" id="m2-d3">A targeted treatment designed to help reduce hair loss. It supports scalp health, promotes circulation, and helps enhance the absorption of active ingredients to support a healthy hair growth cycle.</div>
           </div>
         </div>
       </div>
@@ -389,10 +393,10 @@
     <div class="info-box">
       <div id="info-text">
         <strong>LOCATION</strong><br />
-        부산시 해운대구 우동 1566 푸르지오더원 상가 220호<br />
-        TEL: 010.4885.8189
+        #220, Prugio The One Officetel, 1566 U-dong, Haeundae-gu, Busan, South Korea<br />
+        TEL: +82-10-4885-8189
       </div>
-      <a class="map-btn" href="https://maps.app.goo.gl/RdxRGYX5Uq8StRhU7?g_st=ic" target="_blank" rel="noopener" id="btn-map">구글맵 위치 보기</a>
+      <a class="map-btn" href="https://maps.app.goo.gl/RdxRGYX5Uq8StRhU7?g_st=ic" target="_blank" rel="noopener" id="btn-map">Open in Google Maps</a>
     </div>
 
     <footer>© 2026 momocell. All rights reserved.</footer>
@@ -400,33 +404,6 @@
 
   <script>
     const texts = {
-      ko: {
-        desc: "부산 해운대 프라이빗 헤드스파 & 두피케어\n1:1 맞춤 관리 · 예약제 운영",
-        promoTitle: "🤎 첫 방문 + 구글 리뷰 이벤트",
-        promoDesc: "구글 리뷰 작성 시 첫 방문 5,000원 할인!",
-        labelBooking: "BOOKING & INQUIRY",
-        naver: "네이버 예약하기",
-        whatsapp: "WhatsApp 예약 / 문의",
-        line: "LINE 예약 / 문의",
-        tel: "전화 문의 (010-4885-8189)",
-        labelMenu: "PROGRAM MENU",
-        cat1: "헤드스파 & 두피 디톡스",
-        m1t1: "베이직헤드스파 (60min)", m1p1: "98,000원",
-        m1d1: "두피 및 탈모 진단을 포함한 정밀 분석 후 진행되는 기본 케어입니다. 아로마 릴렉싱, 두피팩, 두피·목 마사지, 트리트먼트를 통해 두피와 모발 컨디션을 개선하며, 기본적인 두피 밸런스 회복과 힐링에 도움을 줍니다.",
-        m1t2: "릴렉싱 탄산 워터스파 (70min)", m1p2: "118,000원",
-        m1d2: "탄산 워터 테라피를 접목한 프리미엄 릴렉싱 헤드스파 프로그램입니다. 전문 두피 진단을 시작으로 아로마 릴렉싱 두피 및 목 마사지, 두피팩, 탄산 워터 테라피, 헤어 트리트먼트까지 진행하여 두피와 모발을 산뜻하게 관리하고 편안한 휴식을 선사합니다.",
-        m1t3: "두피디톡스 + 릴렉싱 탄산 워터스파 (80min)", m1p3: "158,000원",
-        m1d3: "잦은 염색과 외부 환경으로 지친 두피를 위한 집중 디톡스 케어입니다. 해양 활성 성분을 통해 노폐물 배출을 돕고, 탄산 워터 스파와 깊이 있는 두피·목·데콜테 마사지, 따뜻한 복부 디톡스 팩(여성 고객 대상)이 함께 진행되어 전신 릴렉싱과 디톡스 효과를 높여줍니다.",
-        cat2: "탈모 & 모근·문제성 집중케어",
-        m2t1: "모근강화케어 (70min)", m2p1: "138,000원",
-        m2d1: "약해진 모근과 힘없는 모발을 위한 두피 강화 케어입니다. 두피 영양공급과 순환 개선을 통해 모근을 강화하고 건강한 모발 성장을 도와줍니다.",
-        m2t2: "문제성두피재생케어 (70min)", m2p2: "138,000원",
-        m2d2: "민감성, 비듬, 과다 피지 등 다양한 두피 고민 개선을 위한 맞춤 집중 관리 케어입니다. 두피염증, 열감, 비듬, 각질 등 노폐물을 정화하고, 항염 및 재생력을 강화하여 건강한 두피 밸런스를 회복합니다.",
-        m2t3: "탈모집중케어 (80min)", m2p3: "158,000원",
-        m2d3: "탈모 고민 완화를 위한 집중 케어 프로그램입니다. 두피 재생을 활성화하고 혈액순환을 촉진하여 유효 성분의 흡수율을 높이고, 모세혈관 형성을 유도해 탈모 진행을 완화하고 건강한 모발 성장 주기를 돕습니다.",
-        info: "<strong>LOCATION</strong><br />부산시 해운대구 우동 1566 푸르지오더원 상가 220호<br />TEL: 010.4885.8189",
-        map: "구글맵 위치 보기"
-      },
       en: {
         desc: "Welcome to Busan 🌊✈️\nPrivate Head Spa & Scalp Care in Haeundae",
         promoTitle: "🤎 First Visit + Google Review Special",
@@ -453,6 +430,33 @@
         m2d3: "A targeted treatment designed to help reduce hair loss. It supports scalp health, promotes circulation, and helps enhance the absorption of active ingredients to support a healthy hair growth cycle.",
         info: "<strong>LOCATION</strong><br />#220, Prugio The One Officetel, 1566 U-dong, Haeundae-gu, Busan, South Korea<br />TEL: +82-10-4885-8189",
         map: "Open in Google Maps"
+      },
+      ko: {
+        desc: "부산 해운대 프라이빗 헤드스파 & 두피케어\n1:1 맞춤 관리 · 예약제 운영",
+        promoTitle: "🤎 첫 방문 + 구글 리뷰 이벤트",
+        promoDesc: "구글 리뷰 작성 시 첫 방문 5,000원 할인!",
+        labelBooking: "BOOKING & INQUIRY",
+        naver: "네이버 예약하기",
+        whatsapp: "WhatsApp 예약 / 문의",
+        line: "LINE 예약 / 문의",
+        tel: "전화 문의 (010-4885-8189)",
+        labelMenu: "PROGRAM MENU",
+        cat1: "헤드스파 & 두피 디톡스",
+        m1t1: "베이직헤드스파 (60min)", m1p1: "98,000원",
+        m1d1: "두피 및 탈모 진단을 포함한 정밀 분석 후 진행되는 기본 케어입니다. 아로마 릴렉싱, 두피팩, 두피·목 마사지, 트리트먼트를 통해 두피와 모발 컨디션을 개선하며, 기본적인 두피 밸런스 회복과 힐링에 도움을 줍니다.",
+        m1t2: "릴렉싱 탄산 워터스파 (70min)", m1p2: "118,000원",
+        m1d2: "탄산 워터 테라피를 접목한 프리미엄 릴렉싱 헤드스파 프로그램입니다. 전문 두피 진단을 시작으로 아로마 릴렉싱 두피 및 목 마사지, 두피팩, 탄산 워터 테라피, 헤어 트리트먼트까지 진행하여 두피와 모발을 산뜻하게 관리하고 편안한 휴식을 선사합니다.",
+        m1t3: "두피디톡스 + 릴렉싱 탄산 워터스파 (80min)", m1p3: "158,000원",
+        m1d3: "잦은 염색과 외부 환경으로 지친 두피를 위한 집중 디톡스 케어입니다. 해양 활성 성분을 통해 노폐물 배출을 돕고, 탄산 워터 스파와 깊이 있는 두피·목·데콜테 마사지, 따뜻한 복부 디톡스 팩(여성 고객 대상)이 함께 진행되어 전신 릴렉싱과 디톡스 효과를 높여줍니다.",
+        cat2: "탈모 & 모근·문제성 집중케어",
+        m2t1: "모근강화케어 (70min)", m2p1: "138,000원",
+        m2d1: "약해진 모근과 힘없는 모발을 위한 두피 강화 케어입니다. 두피 영양공급과 순환 개선을 통해 모근을 강화하고 건강한 모발 성장을 도와줍니다.",
+        m2t2: "문제성두피재생케어 (70min)", m2p2: "138,000원",
+        m2d2: "민감성, 비듬, 과다 피지 등 다양한 두피 고민 개선을 위한 맞춤 집중 관리 케어입니다. 두피염증, 열감, 비듬, 각질 등 노폐물을 정화하고, 항염 및 재생력을 강화하여 건강한 두피 밸런스를 회복합니다.",
+        m2t3: "탈모집중케어 (80min)", m2p3: "158,000원",
+        m2d3: "탈모 고민 완화를 위한 집중 케어 프로그램입니다. 두피 재생을 활성화하고 혈액순환을 촉진하여 유효 성분의 흡수율을 높이고, 모세혈관 형성을 유도해 탈모 진행을 완화하고 건강한 모발 성장 주기를 돕습니다.",
+        info: "<strong>LOCATION</strong><br />부산시 해운대구 우동 1566 푸르지오더원 상가 220호<br />TEL: 010.4885.8189",
+        map: "구글맵 위치 보기"
       },
       ja: {
         desc: "釜山・海雲台 プライベートヘッドスパ＆頭皮ケア\n1:1 オーダーメイド管理 · 完全予約制",
@@ -539,6 +543,7 @@
 
     function setLang(lang, el) {
       const t = texts[lang];
+      document.documentElement.lang = lang;
       document.getElementById("brand-desc").innerText = t.desc;
       document.getElementById("promo-title").innerText = t.promoTitle;
       document.getElementById("promo-desc").innerText = t.promoDesc;
